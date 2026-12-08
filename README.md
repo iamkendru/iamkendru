@@ -45,6 +45,5 @@ Building useful things and learning in public.
   <img src="https://www.gitskins.com/api/section/social?username=iamkendru&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F87001386%3Fu%3Db8eca39330ebfe296f5b6387bfe06643486da530%26v%3D4" alt="iamkendru social visual" />
 </p>
 
-<a href="https://github.com/iamkendru">GitHub</a> · <a href="https://kyte.bio/kendru">Website</a>
+<a href="https://github.com/iamkendru">GitHub</a> · <a href="kendru.xyz">Website</a>
 
-<p align="center"><sub>kendru · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=iamkendru">GitSkins</a></sub></p>
